@@ -1,12 +1,93 @@
 {
- "encontrado": false,
- "items": [],
+ "encontrado": true,
+ "items": [
+  {
+   "id": "p1076",
+   "nombre": "Caja Calendario Niñas Ref CCN2861",
+   "link": "https://www.maquillajetrendyshop.com/caja-calendario-ninas-ccn2861/p",
+   "imagen": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164729/STN-CCN2861-1.jpg?v=639325991000700000",
+   "precio": 40000.0,
+   "disponible": true,
+   "nivel": "fuerte",
+   "palabras": [
+    "calendario"
+   ]
+  },
+  {
+   "id": "url:https://www.maquillajetrendyshop.com/caja-calendario-ninas-ccn2861/p",
+   "nombre": "Página encontrada en la portada",
+   "link": "https://www.maquillajetrendyshop.com/caja-calendario-ninas-ccn2861/p",
+   "imagen": "",
+   "precio": null,
+   "disponible": true,
+   "nivel": "fuerte",
+   "palabras": [
+    "calendario"
+   ]
+  },
+  {
+   "id": "p1073",
+   "nombre": "Kit Navideño Bombon Ref Knb2784",
+   "link": "https://www.maquillajetrendyshop.com/kit-navideno-bombon-knb2784/p",
+   "imagen": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164544/STN-KNB2784-1.jpg?v=639325997506530000",
+   "precio": 30000.0,
+   "disponible": true,
+   "nivel": "debil",
+   "palabras": [
+    "navideno"
+   ]
+  },
+  {
+   "id": "p1072",
+   "nombre": "Kit Navideño Duo Cotton Ref Knd2785",
+   "link": "https://www.maquillajetrendyshop.com/kit-navideno-duo-knd2785/p",
+   "imagen": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164553/STN-KND2785-1.jpg?v=639325998133130000",
+   "precio": 35000.0,
+   "disponible": true,
+   "nivel": "debil",
+   "palabras": [
+    "navideno"
+   ]
+  },
+  {
+   "id": "p1083",
+   "nombre": "Kit Navideño Fluffy Ref Knb2786",
+   "link": "https://www.maquillajetrendyshop.com/kit-navideño-fluffy-ref-knb2786/p",
+   "imagen": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164556/STN-KND2786+1.jpg?v=639325894033270000",
+   "precio": 50000.0,
+   "disponible": true,
+   "nivel": "debil",
+   "palabras": [
+    "navideno"
+   ]
+  },
+  {
+   "id": "p1074",
+   "nombre": "Kit Navideño Latte Ref Knl2783",
+   "link": "https://www.maquillajetrendyshop.com/kit-navideno-latte-knl2783/p",
+   "imagen": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164565/STN-KNL2783+1.jpg?v=639325897746300000",
+   "precio": 30000.0,
+   "disponible": true,
+   "nivel": "debil",
+   "palabras": [
+    "navideno"
+   ]
+  }
+ ],
  "avisados": [
   "p1047",
   "p1047:disponible",
+  "p1072",
+  "p1073",
+  "p1074",
+  "p1076",
+  "p1076:disponible",
+  "p1083",
+  "url:https://www.maquillajetrendyshop.com/caja-calendario-ninas-ccn2861/p",
+  "url:https://www.maquillajetrendyshop.com/caja-calendario-ninas-ccn2861/p:disponible",
   "url:https://www.maquillajetrendyshop.com/calendario-de-adviento",
   "url:https://www.maquillajetrendyshop.com/calendario-de-adviento:disponible"
  ],
  "ntfy_topic": "trendy-adviento-8adf0d0a",
- "ultima_revision": "2026-12-11T03:39:13+00:00"
+ "ultima_revision": "2026-12-11T20:09:18+00:00"
 }

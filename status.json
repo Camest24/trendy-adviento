@@ -3,7 +3,7 @@
  "items": [
   {
    "id": "p1073",
-   "nombre": "Kit Navideño Bombon Ref Knb2784",
+   "nombre": "Kit Navideño Bombon  KNB2784",
    "link": "https://www.maquillajetrendyshop.com/kit-navideno-bombon-knb2784/p",
    "imagen": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164544/STN-KNB2784-1.jpg?v=639325997506530000",
    "precio": 30000.0,
@@ -15,7 +15,7 @@
   },
   {
    "id": "p1072",
-   "nombre": "Kit Navideño Duo Cotton Ref Knd2785",
+   "nombre": "Kit Navideño Duo Cotton  KND2785",
    "link": "https://www.maquillajetrendyshop.com/kit-navideno-duo-knd2785/p",
    "imagen": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164553/STN-KND2785-1.jpg?v=639325998133130000",
    "precio": 35000.0,
@@ -27,7 +27,7 @@
   },
   {
    "id": "p1083",
-   "nombre": "Kit Navideño Fluffy Ref Knb2786",
+   "nombre": "Kit Navideño Fluffy  KNB2786",
    "link": "https://www.maquillajetrendyshop.com/kit-navideño-fluffy-ref-knb2786/p",
    "imagen": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164556/STN-KND2786+1.jpg?v=639325894033270000",
    "precio": 50000.0,
@@ -39,7 +39,7 @@
   },
   {
    "id": "p1074",
-   "nombre": "Kit Navideño Latte Ref Knl2783",
+   "nombre": "Kit Navideño Latte  KNL2783",
    "link": "https://www.maquillajetrendyshop.com/kit-navideno-latte-knl2783/p",
    "imagen": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164565/STN-KNL2783+1.jpg?v=639325897746300000",
    "precio": 30000.0,
@@ -65,5 +65,5 @@
   "url:https://www.maquillajetrendyshop.com/calendario-de-adviento:disponible"
  ],
  "ntfy_topic": "trendy-adviento-8adf0d0a",
- "ultima_revision": "2026-12-21T09:39:59+00:00"
+ "ultima_revision": "2026-12-21T19:29:34+00:00"
 }

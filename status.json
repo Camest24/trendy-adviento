@@ -1,6 +1,18 @@
 {
- "encontrado": false,
+ "encontrado": true,
  "items": [
+  {
+   "id": "p1076",
+   "nombre": "Caja Calendario Niñas  CCN2861",
+   "link": "https://www.maquillajetrendyshop.com/caja-calendario-ninas-ccn2861/p",
+   "imagen": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164729/STN-CCN2861-1.jpg?v=639325991000700000",
+   "precio": 40000.0,
+   "disponible": true,
+   "nivel": "fuerte",
+   "palabras": [
+    "calendario"
+   ]
+  },
   {
    "id": "p1073",
    "nombre": "Kit Navideño Bombon  KNB2784",
@@ -65,5 +77,5 @@
   "url:https://www.maquillajetrendyshop.com/calendario-de-adviento:disponible"
  ],
  "ntfy_topic": "trendy-adviento-8adf0d0a",
- "ultima_revision": "2026-12-30T08:43:35+00:00"
+ "ultima_revision": "2026-12-30T16:38:54+00:00"
 }
